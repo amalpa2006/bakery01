@@ -1,4 +1,5 @@
        @import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+       @import url('https://fonts.googleapis.com/css2?family=Allura&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
        *{
             box-sizing: border-box;
             margin: 0;
@@ -14,7 +15,7 @@
         }
         ul{
             display: flex;
-            gap: 50px;
+            gap: 40px;
             list-style: none;
         }
         .nav-button{
@@ -45,7 +46,7 @@
     align-items: center;
     gap: 30px;
     padding: 60px 10%;
-    background-color: #f6f0ff;
+    background-color: white;
 }
 
 .hero-content {
@@ -53,9 +54,27 @@
 }
 
 .hero-content h2 {
-    color: blueviolet;
-    font-size: 45px;
+    color:black;
+    font-size: 35px;
     margin: 20px 0;
+    font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  margin: 0;
+ line-height: 0.;
+    
+}
+.hero-content h1{
+    color: blueviolet;
+    font-size: 70px;
+    margin: 20px 0;
+    font-family:"Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal
+  margin: 0;
+    line-height: 0.5;
 }
 
 .hero-content p {
@@ -71,30 +90,32 @@
     border-radius: 25px;
     cursor: pointer;
 }
+
 .hero-buttons {
     display: flex;
-    justify-content: center;
     gap: 15px;
-    margin: 20px auto;
+    margin-top: 25px;
 }
 
 .menu-btn {
     background-color: #491a74;
     color: white;
-    padding: 12px 25px;
+    padding: 10px 20px;
     border: none;
     border-radius: 25px;
     cursor: pointer;
 }
 
 .order-btn {
-    background-color: transparent;
-    color: #491a74;
-    padding: 12px 25px;
-    border: 1px solid #491a74;
+    background: transparent !important;
+    color: black !important;
+    padding: 10px 20px;
+    border: 1px solid black !important;
     border-radius: 25px;
     cursor: pointer;
+    box-shadow: none;
 }
+
 
 .hero-image img {
     width: 100%;
@@ -131,15 +152,19 @@
             border-radius: 15px;
         }
         .violet-box h2{
-            color: #51416b;
+            color: black;
             font-size: 28px;
+            font-family: "Lora", serif;
+            font-optical-sizing: auto;
+            font-weight: weight;
+            font-style: normal;;
         }
         .violet-box p {
             font-size: 17px;
             line-height: 1.6;
         }
         .violet-box ul{
-            display: inline-block;
+            display: inline-block; 
             text-align: left;
             padding-left: 20px;
             margin-top: 10px;
@@ -155,8 +180,12 @@
         }
         .opening h2{
             font-size: 28px;
-            color: #51416b;
+            color: black;
             margin-bottom: 25px;
+            font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;;
         }
         .time{
             width: 80%;
@@ -179,8 +208,12 @@
 
         .contact h2{
             font-size: 28px;
-            color: #51416b;
+            color: black;
             margin-bottom: 25px;
+            font-family: "Lora", serif;
+            font-optical-sizing: auto;
+            font-weight: weight;
+            font-style: normal;;
         }
         .contact p{
             font-size: 15px;
@@ -221,12 +254,17 @@
             margin: 60px auto;
         }
         .menu h2{
-            color: blueviolet;
+            font-family: "Lora", serif;
+            font-optical-sizing: auto;
+            font-weight: weight;
+            font-style: normal;;
+            color: black;
             font-size: 35px;
         }
         .product-grid{
-            display: grid;
-            grid-template-columns: repeat(4,1fr);
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
             gap: 25px;
             width: 90%;
             margin: 30px auto;
@@ -237,6 +275,8 @@
             border:1px solid #ccc;
             border-radius: 20px;
             text-align: center;
+            flex: 1;
+            min-width: 0;
         }
         .card img{
             width: 100%;
