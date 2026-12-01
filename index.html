@@ -6,10 +6,46 @@
     <title>Anti bakers</title>
 
     <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff;
+        }
+
         a{
-            text-decoration: none;
+        text-decoration: none;
+        }
+        .logo{
+            color: #664ca7;
+            font-size: 32px;
+            font-weight: bold;
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center; 
+            margin: 0px 50px;
+        }
+        ul{
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+        .nav-button{
             margin-right: 20px;
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .btn-primary{
+            padding: 10px 30px;
+            background-color: #664ca7;
+            outline: none;
+            border: none;border-radius: 999px;
+            color: white;
         }
         header{
             text-align: center;
@@ -20,16 +56,7 @@
         td{
             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
         }
-        table{
-            width: 70%;
-            height: 250px;
-            margin: 100px auto;
-            border-collapse: collapse;
-            text-align: center;
-            font-size: 22px;
-            border: 3px black;
-        }
-        .violet-box{
+        .violet-box{ 
             width: 80%;
             margin: 40px auto;
             padding: 30px;
@@ -50,9 +77,9 @@
             color: #51416b;
             font-size: 28px;
         }
-        .violet-box p{
-            font-size: 16px;
-            margin-top: 20px;
+        .violet-box p {
+            font-size: 17px;
+            line-height: 1.6;
         }
         .violet-box ul{
             display: inline-block;
@@ -133,58 +160,103 @@
             font-size: 14px;
             margin: 8px;
         }
+        .menu{
+            text-align: center;
+            margin: 60px auto;
+        }
+        .menu h2{
+            color: blueviolet;
+            font-size: 35px;
+        }
+        .product-grid{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 25px;
+            width: 80%;
+            margin: 30px auto;
+        }
+        .card{
+            background-color: #efe3fb;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px(0,0,0,0,1);
+        }
+        .card img{
+            width: 100%;
+            height: 180px;
+            object-fit:cover ;
+            border-radius: 15px;
+        }
+        .h3{
+            color: #51416b;
+        }
+        .card p{
+            color: red;
+            font-weight: bold;
+            font-size: 20px;
+        }
     </style>
 </head>
+<body>
     <div>
     <header>
-        <h1 style="color: blueviolet; text-align: center; font-style: italic;font-size: xx-large;">Anti</h1>
-        <a href="menu">Menu</a>
-        <a href="About">About</a>
-        <a href="Hours">Hours</a>
-        <a href="Contact">Contact</a>
+        <nav>
+            <a class="logo" href="#">Anti</a>
+            <ul class="nav-button">
+                <li><a href="">Home</a></li>
+                <li><a href="">Menu</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+            <button class="btn-primary">Order now</button>
+        </nav>
     </header>
-    <section style="background-color: rgb(239, 227, 251);">
+    <sectionstyle="background-color: rgb(239, 227, 251);>
         <hr>
         <h3 style="color: red;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; text-align: center;">BAKED     FRESH     EVERY MORNING</h3>
         <h2 style="font-family: Georgia, 'Times New Roman', Times, serif; color: blueviolet;font-size: xx-large;text-align: center;font-size: 300%;">Baked with love,Made for you!</h2>
         <h4 style="text-align: center;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;color: black;">Every bite is aperfect blend of fresh ingredients and pure happiness</h4>
         <img src="images/bakers06.jpg.jpeg" alt="Cake photos" width="300" style="display: block;margin: auto;">
-        <button" style="background-color: rgb(73, 26, 116);color: white;display: block;margin: 20px auto;padding: 12px 25px;border: none;border-radius: 25px;font-size: 16px;cursor: pointer;display: block;width: fit-content;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">See our menu</button>
-    
+        <button style="background-color: rgb(73, 26, 116);
+color: white; display: block; margin: 20px auto;padding: 12px 25px;border: none;border-radius: 25px; font-size: 16px; cursor: pointer; width: fit-content;">
+See our menu
+</button>    
     </section>
     </div>
      <div>
         <section>
-            <h3 style="color: black;font-family: Georgia, 'Times New Roman', Times, serif;;font-size: xx-large;text-align: center;font-size: 300%;">Our Bestseller</h3>
-            <table border="1">
-                <thead style="background-color: blueviolet; color: white;">
-                    <th>Photo</th>
-                    <th>cake</th>
-                    <th>Price</th>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><img src="images/bakers04.jpg.jpeg" alt="Cake photos" width="100" style="display: block;margin: auto;"></td>
-                        <td>Chocolate cupcake</td>
-                        <td style="color: red;">$2.50</td>
-                    </tr>
-                    <tr>
-                        <td><img src="images/bakers03.jpg.jpeg" alt="Cake photos" width="100" style="display: block;margin: auto;"></td>
-                        <td>Berry cheesecake</td>
-                        <td style="color: red;">$3.75</td>
-                    </tr>
-                    <tr>
-                        <td><img src="images/bakers02.jpg.jpeg" alt="Cake photos" width="100" style="display: block;margin: auto;"></td>
-                        <td>Chocolate Brownie</td>
-                        <td style="color: red;">$2.99</td>
-                    </tr>
-                    <tr>
-                        <td><img src="images/bakers05.jpg.jpeg" alt="Cake photos" width="100" style="display: block;margin: auto;"></td>
-                        <td>Classic Doughnut</td>
-                        <td style="color: red;">$1.99</td>
-                    </tr>
-                </tbody>
-            </table>
+            
+                <section class="menu">
+    <h2>Our Bestseller</h2>
+
+    <div class="product-grid">
+
+        <div class="card">
+            <img src="images/bakers04.jpg.jpeg" alt="Chocolate cupcake">
+            <h3>Chocolate Cupcake</h3>
+            <p>$2.50</p>
+        </div>
+
+        <div class="card">
+            <img src="images/bakers03.jpg.jpeg" alt="Berry cheesecake">
+            <h3>Berry Cheesecake</h3>
+            <p>$3.75</p>
+        </div>
+
+        <div class="card">
+            <img src="images/bakers02.jpg.jpeg" alt="Chocolate brownie">
+            <h3>Chocolate Brownie</h3>
+            <p>$2.99</p>
+        </div>
+
+        <div class="card">
+            <img src="images/bakers05.jpg.jpeg" alt="Classic doughnut">
+            <h3>Classic Doughnut</h3>
+            <p>$1.99</p>
+        </div>
+
+    </div>
+</section>
         </section>
      </div>
     <section>
@@ -211,7 +283,7 @@
                 </div>
             </div>
         </section>
-        <section>
+        <section >
             <div class="contact">
             <h2>Contact Us</h2>
             <p>123 Sweet Avenue,Bakert Town,USA</p>
