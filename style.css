@@ -1,0 +1,255 @@
+       @import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+       *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff;
+        }
+
+        a{
+        text-decoration: none;
+        }
+        ul{
+            display: flex;
+            gap: 50px;
+            list-style: none;
+        }
+        .nav-button{
+            margin-right: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 20px;
+        }
+        .logo{
+            color: #664ca7;
+            font-family: "Allura", cursive;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 70px;
+         }
+         
+        
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center; 
+            margin: 0px 50px;
+            background-color: #f6f0ff;
+        }
+        
+        .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 60px 10%;
+    background-color: #f6f0ff;
+}
+
+.hero-content {
+    text-align: left;
+}
+
+.hero-content h2 {
+    color: blueviolet;
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.hero-content button {
+    background-color: #491a74;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px auto;
+}
+
+.menu-btn {
+    background-color: #491a74;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.order-btn {
+    background-color: transparent;
+    color: #491a74;
+    padding: 12px 25px;
+    border: 1px solid #491a74;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 20px;
+}
+        .btn-primary{
+            padding: 10px 30px;
+            background-color: #664ca7;
+            outline: none;
+            border: none;border-radius: 999px;
+            color: white;
+        }
+        th{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        td{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .violet-box{ 
+            width: 80%;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #f6f0ff;   
+            border-radius: 25px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+        .violet-box img{
+            width: 90%;
+            height: auto;
+            object-fit: contain;
+            display: block;
+            margin: 15px auto;
+            border-radius: 15px;
+        }
+        .violet-box h2{
+            color: #51416b;
+            font-size: 28px;
+        }
+        .violet-box p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+        .violet-box ul{
+            display: inline-block;
+            text-align: left;
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        .violet-boxp{
+        font-size: 17px;
+        line-height: 1.6;
+        }
+        .opening{
+            width: 80%;
+            margin: 50px auto;
+            text-align: center;
+        }
+        .opening h2{
+            font-size: 28px;
+            color: #51416b;
+            margin-bottom: 25px;
+        }
+        .time{
+            width: 80%;
+            margin: 12px auto;
+            padding: 10px;
+            border:2px dashed #a99abd;
+            border-radius:10px;
+            box-sizing: border-box;
+        }
+        .time p {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 5px;
+        }
+        .contact{
+            text-align: center;
+            margin: 70px auto;
+            padding: 30px 15px;
+        }
+
+        .contact h2{
+            font-size: 28px;
+            color: #51416b;
+            margin-bottom: 25px;
+        }
+        .contact p{
+            font-size: 15px;
+            margin: 18px;
+            color: #333;
+        }
+        .whatsapp{
+            display: inline-block;
+            background-color: #6767a5;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .whatsapp:hover{
+            background-color: #493078;
+        }
+
+        .footer{
+            background-color: #51416b;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+            margin-top: 50px;
+        }
+        .footer h3{
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .footer p{
+            font-size: 14px;
+            margin: 8px;
+        }
+        .menu{
+            text-align: center;
+            margin: 60px auto;
+        }
+        .menu h2{
+            color: blueviolet;
+            font-size: 35px;
+        }
+        .product-grid{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 25px;
+            width: 90%;
+            margin: 30px auto;
+        }
+        .card{
+            background-color:white;
+            padding: 10px;
+            border:1px solid #ccc;
+            border-radius: 20px;
+            text-align: center;
+        }
+        .card img{
+            width: 100%;
+            height: 200px;
+            object-fit:contain ;
+            display: block;
+            border-radius: 15px;
+        }
+        .h3{
+            color: #51416b;
+        }
+        .card p{
+            color: red;
+            font-weight: bold;
+            font-size: 20px;
+        }
