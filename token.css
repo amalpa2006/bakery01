@@ -1,0 +1,27 @@
+:root {
+    color-scheme: light;
+
+    --logo-clr: #664ca7;
+    --heroh2: #33264c;
+    --navbr: #f6f0ff;
+    --heroclr: #ffffff;
+    --borderclr: #e5dcf2;
+    --bgclr: #ffffff;
+    --textclr: #625773;
+    --btntext: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+
+        --logo-clr: #b69ae9;
+        --heroh2: #f5f0fc;
+        --navbr: #292238;
+        --heroclr: #211b2d;
+        --borderclr: #514461;
+        --bgclr: #181522;
+        --textclr: #d0c5df;
+        --btntext: #ffffff;
+    }
+}
