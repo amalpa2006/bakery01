@@ -9,6 +9,9 @@
     --bgclr: #ffffff;
     --textclr: #625773;
     --btntext: #ffffff;
+
+    --chatbtn-clr: #25D366;
+    --hoverclr: #1da851;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,5 +26,8 @@
         --bgclr: #181522;
         --textclr: #d0c5df;
         --btntext: #ffffff;
+
+        --chatbtn-clr: #25D366;
+        --hoverclr: #1da851;
     }
 }
